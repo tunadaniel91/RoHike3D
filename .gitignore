@@ -1,0 +1,38 @@
+# Android Studio
+*.iml
+.idea/workspace.xml
+.idea/caches/
+.idea/deploymentTargetSelector.xml
+.idea/caches/deviceStreaming.xml
+
+# Gradle
+.gradle/
+**/build/
+.kotlin/
+
+# Local machine configuration
+local.properties
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Signing keys and certificates
+*.jks
+*.keystore
+debug.keystore
+*.pem
+*.p12
+
+# Android build artifacts
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary archives
+rohike-3d.zip

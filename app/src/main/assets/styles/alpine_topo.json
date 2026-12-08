@@ -1,0 +1,154 @@
+{
+  "version": 8,
+  "name": "Rohike Alpine Topo",
+  "metadata": {
+    "maplibre:attribution": "© OpenStreetMap contributors, Protomaps, Rohike 3D"
+  },
+  "sources": {
+    "protomaps": {
+      "type": "vector",
+      "url": "pmtiles://file:///data/user/0/com.aistudio.rohike3d.alpine/files/pmtiles/current_region.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#121A1E"
+      }
+    },
+    {
+      "id": "earth",
+      "type": "fill",
+      "source": "protomaps",
+      "source-layer": "earth",
+      "paint": {
+        "fill-color": "#162228"
+      }
+    },
+    {
+      "id": "landcover_scrub",
+      "type": "fill",
+      "source": "protomaps",
+      "source-layer": "landcover",
+      "filter": ["==", "subclass", "scrub"],
+      "paint": {
+        "fill-color": "#1E302A",
+        "fill-opacity": 0.7
+      }
+    },
+    {
+      "id": "landcover_forest",
+      "type": "fill",
+      "source": "protomaps",
+      "source-layer": "landcover",
+      "filter": ["==", "subclass", "wood"],
+      "paint": {
+        "fill-color": "#1C2F27",
+        "fill-opacity": 0.8
+      }
+    },
+    {
+      "id": "landcover_rock",
+      "type": "fill",
+      "source": "protomaps",
+      "source-layer": "landcover",
+      "filter": ["in", "subclass", "scree", "bare_rock"],
+      "paint": {
+        "fill-color": "#28353C",
+        "fill-opacity": 0.85
+      }
+    },
+    {
+      "id": "water",
+      "type": "fill",
+      "source": "protomaps",
+      "source-layer": "water",
+      "paint": {
+        "fill-color": "#1F485B"
+      }
+    },
+    {
+      "id": "water_line",
+      "type": "line",
+      "source": "protomaps",
+      "source-layer": "water",
+      "paint": {
+        "line-color": "#3895D3",
+        "line-width": 1.5
+      }
+    },
+    {
+      "id": "contours_minor",
+      "type": "line",
+      "source": "protomaps",
+      "source-layer": "contours",
+      "filter": ["!=", "index", true],
+      "paint": {
+        "line-color": "#4A616C",
+        "line-width": 0.7,
+        "line-opacity": 0.6
+      }
+    },
+    {
+      "id": "contours_major",
+      "type": "line",
+      "source": "protomaps",
+      "source-layer": "contours",
+      "filter": ["==", "index", true],
+      "paint": {
+        "line-color": "#E5A83B",
+        "line-width": 1.4,
+        "line-opacity": 0.85
+      }
+    },
+    {
+      "id": "roads_minor",
+      "type": "line",
+      "source": "protomaps",
+      "source-layer": "roads",
+      "filter": ["!in", "class", "motorway", "primary", "secondary", "path"],
+      "paint": {
+        "line-color": "#30414A",
+        "line-width": 1.0
+      }
+    },
+    {
+      "id": "roads_major",
+      "type": "line",
+      "source": "protomaps",
+      "source-layer": "roads",
+      "filter": ["in", "class", "motorway", "primary", "secondary"],
+      "paint": {
+        "line-color": "#D17A3C",
+        "line-width": 2.2
+      }
+    },
+    {
+      "id": "hiking_trails",
+      "type": "line",
+      "source": "protomaps",
+      "source-layer": "roads",
+      "filter": ["in", "class", "path", "track", "footway"],
+      "paint": {
+        "line-color": "#FF6B35",
+        "line-width": 2.5,
+        "line-dasharray": [2, 1]
+      }
+    },
+    {
+      "id": "summits_symbol",
+      "type": "circle",
+      "source": "protomaps",
+      "source-layer": "pois",
+      "filter": ["==", "class", "peak"],
+      "paint": {
+        "circle-radius": 5,
+        "circle-color": "#FFC857",
+        "circle-stroke-width": 2,
+        "circle-stroke-color": "#0E1417"
+      }
+    }
+  ]
+}

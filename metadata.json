@@ -1,0 +1,6 @@
+{
+  "name": "Rohike 3D",
+  "description": "Alpine 3D topo and hiking map application for Carpathian mountain trails with PMTiles v3 and GPX navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
