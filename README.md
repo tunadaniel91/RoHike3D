@@ -181,5 +181,14 @@ The goal is not simply to display a map, but to create an open outdoor platform 
 
 ---
 
+## Screenshots
+
+<img width="1440" height="3168" alt="Screenshot_2026-12-09-14-31-58-28_94e4c62997831ec84a12f5308ff1b034" src="https://github.com/user-attachments/assets/326a431d-60a6-4575-80e6-8f618e86b36c" />
+<img width="1440" height="3168" alt="Screenshot_2026-12-09-14-32-04-49_94e4c62997831ec84a12f5308ff1b034" src="https://github.com/user-attachments/assets/e2edb833-41e0-4693-927d-3f9b7b6c3040" />
+<img width="1440" height="3168" alt="Screenshot_2026-12-09-14-32-25-11_94e4c62997831ec84a12f5308ff1b034" src="https://github.com/user-attachments/assets/2c032791-2926-4757-8bcb-0ea3bc65fd6f" />
+<img width="1440" height="3168" alt="Screenshot_2026-12-09-14-32-30-37_94e4c62997831ec84a12f5308ff1b034" src="https://github.com/user-attachments/assets/69e6f249-39e3-4b8d-8e15-4f7aab591ec7" />
+<img width="1440" height="3168" alt="Screenshot_2026-12-09-14-32-43-04_94e4c62997831ec84a12f5308ff1b034" src="https://github.com/user-attachments/assets/50fada36-a044-4b66-87b1-b54a584e36cf" />
+
+
 *RoHike3D — An open-source outdoor exploration project.*
 
